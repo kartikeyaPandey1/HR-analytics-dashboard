@@ -51,8 +51,7 @@ HR-Analytics-Dashboard/
 ---
 
 ## 🖼 Dashboard Preview
-![Dashboard](<img width="1184" height="674" alt="Screenshot 2026-04-13 105609" src="https://github.com/user-attachments/assets/22944571-10a6-400b-9364-5e101ed00188" />
-)
+![Dashboard](dashboard%20preview.png)
 
 ---
 
